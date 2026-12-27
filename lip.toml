@@ -1,6 +1,6 @@
 format = 4
 id = "github.com/qing85566/MinecartChunkLoader"
-version = "0.0.0"
+version = "1.0.0-mc26.60"
 
 [info]
 name = "MinecartChunkLoader"
