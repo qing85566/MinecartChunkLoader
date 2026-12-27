@@ -3,8 +3,8 @@ id = "github.com/LiteLDev/levilamina-mod-template"
 version = "0.0.0"
 
 [info]
-name = "My Mod"
-description = "Description of my mod"
+name = "MinecartChunkLoader"
+description = "Dynamically loads chunks around moving minecarts on both client and server."
 tags = []
 logo = "https://example.com/my-mod/avatar.png"
 
@@ -21,7 +21,7 @@ platform = "win-x64"
 [[variants."".assets]]
 type = "zip"
 urls = ["https://{{id}}/releases/download/v{{version}}/levilamina-mod-template-server-windows-x64.zip"]
-place = [{ src = "my-mod/", dest = "mods/my-mod/" }]
+place = [{ src = "MinecartChunkLoader/", dest = "mods/MinecartChunkLoader/" }]
 
 [[variants.""]]
 side = "client"
@@ -36,4 +36,4 @@ platform = "win-x64"
 [[variants."".assets]]
 type = "zip"
 urls = ["https://{{id}}/releases/download/v{{version}}/levilamina-mod-template-client-windows-x64.zip"]
-place = [{ src = "my-mod/", dest = "mods/my-mod/" }]
+place = [{ src = "MinecartChunkLoader/", dest = "mods/MinecartChunkLoader/" }]
