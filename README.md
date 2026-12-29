@@ -56,7 +56,6 @@ xmake f -y -p windows -a x64 -m release --target_type=client
 xmake
 ```
 
-> 提示：`@levibuildscript/modpacker` 默认输出到 `bin/MinecartChunkLoader/`，连续构建双端时请先将上一次产物另存归档。
 
 ## 许可
 
